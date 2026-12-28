@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bug Priority Helper</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Bug Priority Helper</h1>
+    <p id="tagline">Built by YOUR NAME</p>
+
+    <form id="bug-form">
+      <label for="title">Bug title</label>
+      <input id="title" type="text" placeholder="Checkout button does nothing" required>
+
+      <label for="impact">How bad is it for the user?</label>
+      <select id="impact">
+        <option value="high">High: they are blocked</option>
+        <option value="medium">Medium: there is a workaround</option>
+        <option value="low">Low: cosmetic</option>
+      </select>
+
+      <label for="frequency">How often does it happen?</label>
+      <select id="frequency">
+        <option value="often">Often</option>
+        <option value="sometimes">Sometimes</option>
+        <option value="rarely">Rarely</option>
+      </select>
+
+      <button type="submit">Suggest priority</button>
+    </form>
+
+    <p id="result" role="status"></p>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>

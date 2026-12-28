@@ -1,0 +1,52 @@
+/* Colors live here, so they are easy to change. */
+:root {
+  --page: #eef3f1;
+  --card: #ffffff;
+  --text: #17302b;
+  --accent: #0b6b57;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px 16px;
+  background: var(--page);
+  color: var(--text);
+  font: 17px/1.5 system-ui, sans-serif;
+}
+
+main {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 28px;
+  background: var(--card);
+  border-radius: 12px;
+}
+
+h1 { margin: 0; font-size: 28px; line-height: 1.2; }
+
+label { display: block; margin: 18px 0 6px; font-weight: 600; }
+
+input, select, button {
+  width: 100%;
+  padding: 12px;
+  font: inherit;
+  color: inherit;
+  background: #ffffff;
+  border: 1px solid #78908a;
+  border-radius: 8px;
+}
+
+button {
+  margin-top: 24px;
+  color: #ffffff;
+  background: var(--accent);
+  border-color: var(--accent);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+:focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
+
+#result { margin: 20px 0 0; font-size: 20px; font-weight: 600; overflow-wrap: anywhere; }
