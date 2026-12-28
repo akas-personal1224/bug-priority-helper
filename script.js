@@ -2,7 +2,7 @@
 const RULES = {
   "high-often": "P1",
   "high-sometimes": "P1",
-  "high-rarely": "P4",
+  "high-rarely": "P2", //fixed priority
   "medium-often": "P2",
   "medium-sometimes": "P3",
   "medium-rarely": "P3",
